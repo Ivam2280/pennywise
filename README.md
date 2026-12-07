@@ -2,6 +2,58 @@
 
 Pennywise is a personal finance tracker for managing accounts, recording income and expenses, and comparing spending with monthly budgets. It runs as a browser-based demo or as a self-hosted app with sign-in and a saved ledger.
 
+## Screenshots
+
+All screenshots use sample data from the demo.
+
+### Desktop overview
+
+![Pennywise desktop overview with balance totals, cash flow, spending categories, recent transactions, and budgets](docs/screenshots/desktop-overview.png)
+
+The overview shows your total balance, how income and expenses compare with last month, and which budgets are close to their limits.
+
+<details>
+<summary>More desktop screenshots</summary>
+
+#### Analytics
+
+![Analytics report with daily cash flow, a category breakdown, a six-month chart, and a spending calendar](docs/screenshots/desktop-analytics.png)
+
+Compare daily cash flow with the previous month, see which categories changed, and spot high-spending days in the calendar.
+
+#### Transactions
+
+![Transaction ledger with search, account and category filters, and CSV export](docs/screenshots/desktop-transactions.png)
+
+Find income, expenses, and transfers by name or narrow the ledger by type, account, or category before exporting it as CSV.
+
+#### Accounts
+
+![Combined balance and individual balances for a card, a savings account, and cash](docs/screenshots/desktop-accounts.png)
+
+See how your balance is distributed across accounts, open an account to edit it, or start a transfer.
+
+#### Budgets
+
+![Monthly budgets showing remaining amounts and a shopping category that exceeded its limit](docs/screenshots/desktop-budgets.png)
+
+Track how much is left in each category and identify which spending limits have been exceeded.
+
+#### Settings in dark mode
+
+![Dark settings screen with account, language, theme, currency, and data controls](docs/screenshots/desktop-settings.png)
+
+Manage sign-in, choose the interface language and display currency, and export your transactions.
+
+</details>
+
+### Mobile
+
+| Overview | New transaction |
+| --- | --- |
+| <img src="docs/screenshots/mobile-overview.png" width="280" alt="Mobile overview with the total balance, cash flow chart, and bottom navigation"> | <img src="docs/screenshots/mobile-new-transaction.png" width="280" alt="Mobile expense form with amount, date, account, category, and note fields"> |
+| Check your balance and monthly activity, then use the bottom navigation to switch sections. | Record an expense, income, or transfer from the same form. |
+
 ## Features
 
 - Track balances across accounts and record transfers between them.
