@@ -1,7 +1,7 @@
 import { createLocalJWKSet, jwtVerify } from 'jose'
 import { allowedCategoryChanges, currencyLocked, dataSchema } from '../src/model.js'
+import { exchangeRates } from '../src/reference-rates.js'
 import { database, readLedger, writeLedger } from './store.mjs'
-import { exchangeRates } from './rates.mjs'
 
 const googleKeys = 'https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com'
 const allowedProviders = new Set(['password', 'google.com'])

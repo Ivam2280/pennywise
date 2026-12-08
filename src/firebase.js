@@ -4,14 +4,14 @@ import {
   onAuthStateChanged, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut,
 } from '@firebase/auth'
 
-const project = {
+const project = import.meta.env.MODE === 'pages' ? null : {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
   projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
   appId: import.meta.env.VITE_FIREBASE_APP_ID,
 }
 
-const auth = Object.values(project).every(Boolean) ? getAuth(initializeApp(project)) : null
+const auth = project && Object.values(project).every(Boolean) ? getAuth(initializeApp(project)) : null
 if (auth) auth.languageCode = 'ru'
 
 function configuredAuth() {
@@ -43,7 +43,7 @@ export const leave = () => signOut(configuredAuth())
 
 export function authError(error) {
   const messages = {
-    'auth/not-configured': 'Вход недоступен. Проверьте настройки Firebase.',
+    'auth/not-configured': import.meta.env.MODE === 'pages' ? 'В демоверсии GitHub Pages вход недоступен.' : 'Вход недоступен. Проверьте настройки Firebase.',
     'auth/invalid-email': 'Проверьте адрес электронной почты.',
     'auth/invalid-credential': 'Неверная почта или пароль.',
     'auth/wrong-password': 'Неверная почта или пароль.',

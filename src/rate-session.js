@@ -13,6 +13,16 @@ function cachedRates() {
   }
 }
 
+async function loadRates() {
+  if (import.meta.env.MODE === 'pages') {
+    const { exchangeRates } = await import('./reference-rates.js')
+    return exchangeRates()
+  }
+  const response = await fetch('/api/rates')
+  if (!response.ok) throw new Error('exchange-unavailable')
+  return response.json()
+}
+
 export function useRates() {
   const [snapshot, setSnapshot] = useState(cachedRates)
   const [error, setError] = useState(false)
@@ -23,9 +33,7 @@ export function useRates() {
     running.current = true
     setLoading(true)
     try {
-      const response = await fetch('/api/rates')
-      if (!response.ok) throw new Error('exchange-unavailable')
-      const result = await response.json()
+      const result = await loadRates()
       if (!validSnapshot(result)) throw new Error('exchange-format')
       setSnapshot(result)
       setError(false)

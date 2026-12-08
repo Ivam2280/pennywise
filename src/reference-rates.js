@@ -1,5 +1,5 @@
-import { currencies } from '../src/model.js'
-import { rateRefresh } from '../src/exchange.js'
+import { currencies } from './model.js'
+import { rateRefresh } from './exchange.js'
 
 const codes = currencies.filter(code => code !== 'UAH')
 const calendar = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Kyiv', year: 'numeric', month: '2-digit', day: '2-digit' })

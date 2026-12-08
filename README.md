@@ -2,6 +2,8 @@
 
 Pennywise is a personal finance tracker for managing accounts, recording income and expenses, and comparing spending with monthly budgets. It runs as a browser-based demo or as a self-hosted app with sign-in and a saved ledger.
 
+[Try the GitHub Pages demo](https://ivam2280.github.io/pennywise/). The demo uses sample data, stores changes in your browser, and fetches reference rates directly from the providers. Sign-in and database storage require the server setup below.
+
 ## Screenshots
 
 All screenshots use sample data from the demo.
@@ -137,7 +139,7 @@ For hosted deployments, provide the `VITE_FIREBASE_*` variables at build time, a
 | `src/analytics*.{js,jsx}`, `src/charts.jsx` | Analytics calculations and chart components. |
 | `src/settings.jsx`, `src/locale.jsx`, `src/messages.js` | User preferences, formatting, and translations. |
 | `server/api.mjs`, `server/store.mjs` | API routes, Firebase token verification, and Neon queries. |
-| `server/rates.mjs` | Cached reference rates from the National Bank of Ukraine with Frankfurter as a fallback. |
+| `src/reference-rates.js` | Cached reference rates from the National Bank of Ukraine with Frankfurter as a fallback. |
 | `server/local.mjs`, `server/worker.mjs` | Local Node server and Worker entry point. |
 | `scripts/build-worker.mjs` | Packages the browser assets and API into the Worker bundle. |
 

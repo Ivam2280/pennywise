@@ -320,6 +320,7 @@ Pennywise, обзор|Pennywise, overview|Pennywise, огляд
 Вход|Sign in|Вхід
 Вход через Google недоступен на этом адресе.|Google sign-in is unavailable on this domain.|Вхід через Google недоступний на цьому домені.
 Вход недоступен. Проверьте настройки Firebase.|Sign-in is unavailable. Check the Firebase configuration.|Вхід недоступний. Перевірте налаштування Firebase.
+В демоверсии GitHub Pages вход недоступен.|Sign-in is unavailable in the GitHub Pages demo.|У демоверсії GitHub Pages вхід недоступний.
 Действие с аккаунтом|Account action|Дія з акаунтом
 Если аккаунт с такой почтой существует, мы отправили ссылку для сброса пароля.|If an account exists for this email, we sent a password reset link.|Якщо акаунт із такою поштою існує, ми надіслали посилання для скидання пароля.
 Забыли пароль?|Forgot password?|Забули пароль?
